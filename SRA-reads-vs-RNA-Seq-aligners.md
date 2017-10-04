@@ -12,6 +12,6 @@ while  read line; do echo "/u/home/h/harryyan//sratoolkit/bin/fastq-dump --split
 # Internal use
 
 ```
-/u/home/s/serghei/scratch/rop_review/SRA_ROP_aligners
-```
+Sra files are downlaoding here
+/u/home/s/shahar/scratch/SRA_ROP_aligners```
 
