@@ -12,5 +12,10 @@ Details on how the human transcriptomics reads are provided in the original pape
 
 ## Simulate repeat reads 
 
-We have used 
+We have used [wgsim](https://github.com/lh3/wgsim) simulator to simulate reads from repbase database of repeat elements
+
+```
+wgsim -r 0.01 -e 0.01 -1 100 -2 100 -A 0 -N 500 repbase.fa repeats_500_1.fastq repeats_500_2.fastq
+```
+
 
