@@ -15,3 +15,4 @@ while  read line; do echo "/u/home/h/harryyan//sratoolkit/bin/fastq-dump --split
 Sra files are downlaoding here
 /u/home/s/shahar/scratch/SRA_ROP_aligners```
 
+
