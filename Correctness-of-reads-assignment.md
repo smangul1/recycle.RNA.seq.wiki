@@ -18,4 +18,13 @@ We have used [wgsim](https://github.com/lh3/wgsim) simulator to simulate reads f
 wgsim -r 0.01 -e 0.01 -1 100 -2 100 -A 0 -N 500 repbase.fa repeats_500_1.fastq repeats_500_2.fastq
 ```
 
+## Simulate NCL reads
+
+We have simulated 100 NCL transcripts using [FUSIM](http://aebruno.github.io/fusim/manual.html). 
+
+```
+java -jar /u/home/s/serghei/project/code/fusim-0.2.2/fusim.jar      --gene-model=/u/home/s/serghei/project/code/fusim-0.2.2/refFlat.txt      --fusions=100      --reference=/u/home/s/serghei/project/code/fusim-0.2.2/hg19.fa      --fasta-output=fusions.fasta      --text-output=fusions.txt
+```
+
+We simulated 500 reads from NCL transcripts 
 
