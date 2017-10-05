@@ -28,3 +28,25 @@ java -jar /u/home/s/serghei/project/code/fusim-0.2.2/fusim.jar      --gene-model
 
 We simulated 500 reads from NCL transcripts 
 
+```
+wgsim -r 0.01 -e 0.01 -1 100 -2 100 -A 0 -N 500 fusions.fasta NCL_1.fastq NCL_2.fastq
+```
+
+## Simulate immune reads
+
+## Simulate microbiome reads
+
+
+We randomly select 100 virus species from NCBI Virus database to simulate virus reads
+
+```
+
+```
+
+We randomly select 100 bacteria species from NCBI Bacteria database to simulate bacteria reads
+
+
+```
+```
+
+
