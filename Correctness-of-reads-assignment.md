@@ -46,10 +46,22 @@ Number of reads for IGH 19,109 2x100bp reads
 Number of reads for TCRA 71,564 2x100bp reads
 
 
+
 ```
 IGH_sim_rl_100_cov_32_1.fastq  TCRA_sim_rl_100_cov_32_1.fastq
 IGH_sim_rl_100_cov_32_2.fastq  TCRA_sim_rl_100_cov_32_2.fastq
 ```
+
+
+Select 250 reads from each chain
+
+```
+head -n 1000 IGH_sim_rl_100_cov_32_1.fastq >IGH_sim_rl_100_cov_32_reads_250_1.fastq
+head -n 1000 IGH_sim_rl_100_cov_32_2.fastq >IGH_sim_rl_100_cov_32_reads_250_2.fastq 
+head -n 1000 TCRA_sim_rl_100_cov_32_1.fastq >TCRA_sim_rl_100_cov_32_reads_250_1.fastq
+head -n 1000 TCRA_sim_rl_100_cov_32_2.fastq >TCRA_sim_rl_100_cov_32_reads_250_2.fastq
+```
+
 
 ## Simulate microbiome reads
 
