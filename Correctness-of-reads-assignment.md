@@ -54,16 +54,16 @@ IGH_sim_rl_100_cov_32_2.fastq  TCRA_sim_rl_100_cov_32_2.fastq
 ## Simulate microbiome reads
 
 
-We randomly select 100 virus species from NCBI Virus database to simulate virus reads
+Simulate 5000 reads from viruses
 
 ```
-
+wgsim -r 0.01 -e 0.01 -1 100 -2 100 -A 0 -N 5000 ~/project/Viruses/viruses.fa  virus_500_1.fastq virus_500_2.fastq
 ```
 
-We randomly select 100 bacteria species from NCBI Bacteria database to simulate bacteria reads
-
+Simulate 5000 reads from bacteria
 
 ```
+wgsim -r 0.01 -e 0.01 -1 100 -2 100 -A 0 -N 5000  ~/project/Bacteria/bacteria.fa bacteria_500_1.fastq bacteria_500_2.fastq 
 ```
 
 
