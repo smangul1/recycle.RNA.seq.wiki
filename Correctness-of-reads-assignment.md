@@ -8,7 +8,7 @@
 
 We performed additional analysis based on simulated and experimental data to show the correctness of reads assignment into the categories. 
 
-We have simulated a RNA-Seq mixture composed of human transcrptomics reads (including low-quality reads); repeat reads, NCL reads, immune reads and microbial reads. 
+We have simulated a RNA-Seq mixture composed of 100bp human transcrptomics reads (including low-quality reads); repeat reads, NCL reads, immune reads and microbial reads. 
 
 ## Simulate human transcriptomics reads 
 
