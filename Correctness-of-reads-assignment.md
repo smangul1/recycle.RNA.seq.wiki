@@ -1,3 +1,9 @@
+# Internal
+
+```
+/u/home/s/serghei/scratch/rop_review/
+```
+
 # Simulation setup
 
 We performed additional analysis based on simulated and experimental data to show the correctness of reads assignment into the categories. 
