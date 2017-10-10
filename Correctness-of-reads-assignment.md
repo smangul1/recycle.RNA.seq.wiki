@@ -40,6 +40,17 @@ wgsim -r 0.01 -e 0.01 -1 100 -2 100 -A 0 -N 500 fusions.fasta NCL_1.fastq NCL_2.
 
 ## Simulate immune reads
 
+We simulated immune reads from recombined B and T cell receptor transcripts, as described [here](https://www.biorxiv.org/content/early/2017/03/25/089235)
+
+Number of reads for IGH 19,109 2x100bp reads
+Number of reads for TCRA 71,564 2x100bp reads
+
+
+```
+IGH_sim_rl_100_cov_32_1.fastq  TCRA_sim_rl_100_cov_32_1.fastq
+IGH_sim_rl_100_cov_32_2.fastq  TCRA_sim_rl_100_cov_32_2.fastq
+```
+
 ## Simulate microbiome reads
 
 
