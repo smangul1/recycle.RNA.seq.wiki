@@ -66,16 +66,20 @@ head -n 1000 TCRA_sim_rl_100_cov_32_2.fastq >TCRA_sim_rl_100_cov_32_reads_250_2.
 ## Simulate microbiome reads
 
 
-Simulate 5000 reads from viruses
+Simulate 250 reads from viruses
 
 ```
-wgsim -r 0.01 -e 0.01 -1 100 -2 100 -A 0 -N 5000 ~/project/Viruses/viruses.fa  virus_500_1.fastq virus_500_2.fastq
+wgsim -r 0.01 -e 0.01 -1 100 -2 100 -A 0 -N 500 ~/project/Viruses/viruses.fa  virus_1.fastq virus_2.fastq >log
+head -n 1000 virus_1.fastq >virus_1.fastq2
+mv   virus_1.fastq2 virus_1.fastq
 ```
 
-Simulate 5000 reads from bacteria
+Simulate 250 reads from bacteria
 
 ```
-wgsim -r 0.01 -e 0.01 -1 100 -2 100 -A 0 -N 5000  ~/project/Bacteria/bacteria.fa bacteria_500_1.fastq bacteria_500_2.fastq 
+wgsim -r 0.01 -e 0.01 -1 100 -2 100 -A 0 -N 5000  ~/project/Bacteria/bacteria.fa bacteria_5000_1.fastq bacteria_5000_2.fastq  >log_bacteria.txt
+head -n 1000 bacteria_5000_1.fastq >bacteria_1.fastq
+head -n 1000 bacteria_5000_2.fastq >bacteria_2.fastq 
 ```
 
 
