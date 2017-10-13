@@ -1,6 +1,6 @@
 # Data 
 
-20 SRA samples were randomly selected. 
+15 SRA samples were randomly selected. 
 
 Comand used to download samples:
 
