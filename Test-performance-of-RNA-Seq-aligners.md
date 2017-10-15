@@ -1,3 +1,13 @@
+# Tets novoalign
+
+```
+while read line;do echo "~/collab/code/rop-project/benchmark_RNASeq_aligners/code/run.Novoalign.sh /u/home/s/serghei/scratch/rop_review/SRA_ROP_aligners/data/${line}_1.fastq /u/home/s/serghei/scratch/rop_review/SRA_ROP_aligners/data/${line}_2.fastq $PWD/${line}_Novoalign">run_${line}.sh;done<samples.txt
+
+/u/home/s/serghei/scratch/rop_review/SRA_ROP_aligners
+
+```
+
+
 # Data 
 
 15 SRA samples were randomly selected. 
