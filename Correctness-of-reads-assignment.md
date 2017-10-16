@@ -12,9 +12,11 @@ We have simulated a RNA-Seq mixture composed of 100bp human transcrptomics reads
 
 ## Simulate human transcriptomics reads 
 
-Human transcriptomics reads were downloaded from  [http://bioinf.itmat.upenn.edu/BEERS/bp1/index.php](http://bioinf.itmat.upenn.edu/BEERS/bp1/index.php) (human_t3r1.tar.bz2).
+Human transcriptomics reads were simulated from known isoforms using the following command:
 
-Details on how the human transcriptomics reads are provided in the original paper:  Baruzzo, Giacomo, et al. "Simulation-based comprehensive benchmarking of RNA-seq aligners." Nature methods 14.2 (2017): 135-139. 
+```
+wgsim -r 0.01 -e 0.01 -1 100 -2 100 -A 0 -N 10000 ~/project/Homo_sapiens/hg19KnownIsoforms/hg19KnownGene.exon_polya200.fa reads_TR_1.fastq reads_TR_2.fastq >log 2>log2
+```
 
 ## Simulate repeat reads 
 
