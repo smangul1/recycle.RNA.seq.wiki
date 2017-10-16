@@ -8,14 +8,26 @@
 
 We performed additional analysis based on simulated and experimental data to show the correctness of reads assignment into the categories. 
 
+
+
+
+
 We have simulated a RNA-Seq mixture composed of 100bp human transcrptomics reads (including low-quality reads); repeat reads, NCL reads, immune reads and microbial reads. 
 
 ## Simulate human transcriptomics reads 
 
+We first obtain the sequences of the transcripts using the following command:
+
+```
+ gffread genes.gtf -g genome.fa -w isoforms_GRCh37_Ensembl.fasta
+```
+
+
+
 Human transcriptomics reads were simulated from known isoforms using the following command:
 
 ```
-wgsim -r 0.01 -e 0.01 -1 100 -2 100 -A 0 -N 10000 ~/project/Homo_sapiens/hg19KnownIsoforms/hg19KnownGene.exon_polya200.fa reads_TR_1.fastq reads_TR_2.fastq >log 2>log2
+wgsim -r 0.01 -e 0.01 -1 100 -2 100 -A 0 -N 10000 isoforms_GRCh37_Ensembl.fasta reads_TR_1.fastq reads_TR_2.fastq >log 2>log2
 ```
 
 ## Simulate repeat reads 
