@@ -96,4 +96,32 @@ head -n 1000 bacteria_5000_1.fastq >bacteria_1.fastq
 head -n 1000 bacteria_5000_2.fastq >bacteria_2.fastq 
 ```
 
+# Merge reads
+
+
+```
+cat */*1.fastq >reads_mixture_1.fastq
+cat */*2.fastq >reads_mixture_2.fastq
+```
+
+
+```
+
+   1000 simulated_immune/IGH_sim_rl_100_cov_32_reads_250_1.fastq
+   1000 simulated_immune/IGH_sim_rl_100_cov_32_reads_250_2.fastq
+   1000 simulated_immune/TCRA_sim_rl_100_cov_32_reads_250_1.fastq
+   1000 simulated_immune/TCRA_sim_rl_100_cov_32_reads_250_2.fastq
+   1000 simulated_microbiome/bacteria_1.fastq
+   1000 simulated_microbiome/bacteria_2.fastq
+   1000 simulated_microbiome/virus_1.fastq
+   1000 simulated_microbiome/virus_2.fastq
+   1976 simulated_NCL_reads/NCL_1.fastq
+   1976 simulated_NCL_reads/NCL_2.fastq
+   1372 simulated_repeat_reads/repeats_500_1.fastq
+   1372 simulated_repeat_reads/repeats_500_2.fastq
+  40000 simulated_transcriptomics_reads/reads_TR_1.fastq
+  40000 simulated_transcriptomics_reads/reads_TR_2.fastq
+```
+
+
 
