@@ -20,6 +20,7 @@ We first obtain the sequences of the transcripts using the following command:
 
 ```
  gffread genes.gtf -g genome.fa -w isoforms_GRCh37_Ensembl.fasta
+gffread ~/project/Homo_sapiens/Ensembl/Homo_sapiens.GRCh38.79.gtf -g ~/project/Homo_sapiens/igenomes/genome.fa -w isoforms_GRCh38_Ensembl.fasta
 ```
 
 
