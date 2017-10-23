@@ -2,7 +2,13 @@
 
 ```
 python ~/collab/code/cmd/mapping_RNASeq/prepare.py tools.txt samples.txt /u/home/s/serghei/scratch/rop_review/simulated_new/data/
+/u/home/s/serghei/scratch/rop_review/simulated_new
 ```
+
+# Upload simulated data online
+
+- todo
+
 
 # Real data
 
