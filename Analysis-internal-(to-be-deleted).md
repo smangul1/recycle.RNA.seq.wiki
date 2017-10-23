@@ -1,3 +1,11 @@
+# Map new simulated reads onto genome using all aligners
+
+```
+python ~/collab/code/cmd/mapping_RNASeq/prepare.py tools.txt samples.txt /u/home/s/serghei/scratch/rop_review/simulated_new/data/
+```
+
+# Real data
+
 ```
 
 /u/home/s/serghei/scratch/rop_review/SRA_ROP_aligners
