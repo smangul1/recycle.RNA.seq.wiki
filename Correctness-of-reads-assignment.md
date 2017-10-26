@@ -124,5 +124,9 @@ cat */*2.fastq >reads_mixture_2.fastq
   40000 simulated_transcriptomics_reads/reads_TR_2.fastq
 ```
 
+## Add prefix for each read
 
+```
+sed 's/@/@transcriptomics_/' reads_GRCh38_TR_2.fastq >reads_GRCh38_TR_2.fastqnew
+```
 
