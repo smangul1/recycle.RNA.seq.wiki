@@ -1,4 +1,9 @@
 
+# Number unmapped reads SRA
+```
+awk '{print $1/4,$2}' number_reads.txt | grep -v total | sed 's/results\///' | sed 's/_1_unmapped.fastq//' | sed 's/_/,/' | awk '{print $1","$2}' >number_reads2.txt
+```
+
 
 # Map new simulated reads onto genome using all aligners
 
