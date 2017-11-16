@@ -1,3 +1,10 @@
+# Map simulated reads with default and tuned
+
+```
+/u/home/s/serghei/scratch_flash/mapping_simulation
+```
+
+
 
 # Number unmapped reads SRA
 ```
