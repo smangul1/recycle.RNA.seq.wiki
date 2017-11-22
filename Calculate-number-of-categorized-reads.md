@@ -11,3 +11,12 @@
 ```
 ~/collab/code/rop-project/validation/simulated_data/code/rop_simulated_data_per_category.sh
 ```
+
+Output:
+
+```
+288,109,116,0,0
+0,283,0,0,0
+0,0,7,0,0
+````
+
