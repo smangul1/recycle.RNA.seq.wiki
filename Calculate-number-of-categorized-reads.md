@@ -9,6 +9,7 @@
 ## Number of reads accounted by ROP by categories
 
 ```
+cd rop_default/
 ~/collab/code/rop-project/validation/simulated_data/code/rop_simulated_data_per_category.sh
 ```
 
