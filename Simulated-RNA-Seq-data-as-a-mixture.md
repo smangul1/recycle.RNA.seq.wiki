@@ -39,20 +39,6 @@ We have used [wgsim](https://github.com/lh3/wgsim) simulator to simulate reads f
 wgsim -r 0.01 -e 0.01 -1 100 -2 100 -A 0 -N 500 repbase.fa repeats_500_1.fastq repeats_500_2.fastq
 ```
 
-## Simulate NCL reads
-
-We have simulated 100 NCL transcripts using [FUSIM](http://aebruno.github.io/fusim/manual.html). 
-
-```
-java -jar /u/home/s/serghei/project/code/fusim-0.2.2/fusim.jar      --gene-model=/u/home/s/serghei/project/code/fusim-0.2.2/refFlat.txt      --fusions=100      --reference=/u/home/s/serghei/project/code/fusim-0.2.2/hg19.fa      --fasta-output=fusions.fasta      --text-output=fusions.txt
-```
-
-We simulated 500 reads from NCL transcripts 
-
-```
-wgsim -r 0.01 -e 0.01 -1 100 -2 100 -A 0 -N 500 fusions.fasta NCL_1.fastq NCL_2.fastq
-```
-
 ## Simulate immune reads
 
 We simulated immune reads from recombined B and T cell receptor transcripts, as described [here](https://www.biorxiv.org/content/early/2017/03/25/089235)
@@ -106,27 +92,4 @@ cat */*2.fastq >reads_mixture_2.fastq
 ```
 
 
-```
-
-   1000 simulated_immune/IGH_sim_rl_100_cov_32_reads_250_1.fastq
-   1000 simulated_immune/IGH_sim_rl_100_cov_32_reads_250_2.fastq
-   1000 simulated_immune/TCRA_sim_rl_100_cov_32_reads_250_1.fastq
-   1000 simulated_immune/TCRA_sim_rl_100_cov_32_reads_250_2.fastq
-   1000 simulated_microbiome/bacteria_1.fastq
-   1000 simulated_microbiome/bacteria_2.fastq
-   1000 simulated_microbiome/virus_1.fastq
-   1000 simulated_microbiome/virus_2.fastq
-   1976 simulated_NCL_reads/NCL_1.fastq
-   1976 simulated_NCL_reads/NCL_2.fastq
-   1372 simulated_repeat_reads/repeats_500_1.fastq
-   1372 simulated_repeat_reads/repeats_500_2.fastq
-  40000 simulated_transcriptomics_reads/reads_TR_1.fastq
-  40000 simulated_transcriptomics_reads/reads_TR_2.fastq
-```
-
-## Add prefix for each read
-
-```
-sed 's/@/@transcriptomics_/' reads_GRCh38_TR_2.fastq >reads_GRCh38_TR_2.fastqnew
-```
 
