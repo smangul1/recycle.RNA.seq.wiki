@@ -1,8 +1,0 @@
-```
-  140272320 SRR3157479_1.fastq
-  140272320 SRR3157479_2.fastq
-  111888148 SRR3181023_1.fastq
-  111888148 SRR3181023_2.fastq
-```
-
-needs to devide by 4
